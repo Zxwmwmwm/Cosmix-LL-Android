@@ -1,0 +1,10 @@
+*.levipack
+*.mcmod
+*.so
+*.dmp
+*.apk
+*.keystore
+*.env
+__pycache__/
+build/
+dist/

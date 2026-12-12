@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/Zxwmwmwm/Cosmix-LL-Android"
+version = "1.1.2"
+
+[info]
+name = "Cosmix"
+description = "Customize capes, wings, outfits, armor visibility, and combat effects in Minecraft Bedrock on LeviLauncher Android."
+tags = ["visual", "cosmetic", "client"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/{{version}}/Cosmix-1.1.2.mcmod"]
